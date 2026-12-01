@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第48课Juan的早晨与起居动词](lessons/lesson-48/class-questions.md)｜[背前半单词与下次朗读](lessons/lesson-48/homework.md)。11月26日：从读高中讲到早餐、送弟妹及乘公交，重点是起居代词和早晚表达。作业词表的前半分界未明确。整理稿报告00:09—65:35，本次未核听原音，未确认有新的独立课文听力。[本课词汇及薄弱项](vocabulary.md#第-48-课)。
+- 最新课程：[第49课La Casa Roja：工作、收入与接待住客](lessons/lesson-49/class-questions.md)｜[老师建议复习什么](lessons/lesson-49/homework.md)。11月30日：工作表达、给钱句里的直接与间接宾语、de calidad、ocuparse de、sobre三义。科目词以识别为主，主动会说两个即可；未确认新增正式作业。整理稿报告00:01—63:45，未核听原音，右栏不补猜。[本课词汇及薄弱项](vocabulary.md#第-49-课)。
+
+- 前课内容：[第48课Juan的早晨与起居动词](lessons/lesson-48/class-questions.md)｜[背前半单词与下次朗读](lessons/lesson-48/homework.md)。11月26日：从读高中讲到早餐、送弟妹及乘公交，重点是起居代词和早晚表达。作业词表的前半分界未明确。整理稿报告00:09—65:35，本次未核听原音，未确认有新的独立课文听力。[本课词汇及薄弱项](vocabulary.md#第-48-课)。
 
 - 前课内容：[第47课代词位置与《La casa de Juan》听读](lessons/lesson-47/class-questions.md)｜[书面作业与19/22批改](lessons/lesson-47/homework.md#第47课作答与批改)。11月24日：代词前置与原形后连写、después de与siguiente、年龄比较及家庭段听辨；老师要求记picante和beso。听力确认到Trabaja en un hospital。已补录作业三处拼写或用词问题，不算第48课新增失误。
 
