@@ -4,6 +4,7 @@
 
 | 课次 | 课中问题与知识点 | 课后作业 |
 | --- | --- | --- |
+| 第 50 课 | [La Casa Roja的作息、钟点和出门](lesson-50/class-questions.md) | [朗读《La Casa Roja》](lesson-50/homework.md) |
 | 第 49 课 | [La Casa Roja：工作、收入与接待住客](lesson-49/class-questions.md) | [明确复习要求；未确认新作业](lesson-49/homework.md) |
 | 第 48 课 | [Juan的早晨、起居动词与公交](lesson-48/class-questions.md) | [背前半单词与下次朗读](lesson-48/homework.md) |
 | 第 47 课 | [代词位置与《La casa de Juan》听读](lesson-47/class-questions.md) | [22题及19/22批改](lesson-47/homework.md) |

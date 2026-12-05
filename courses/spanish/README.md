@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第49课La Casa Roja：工作、收入与接待住客](lessons/lesson-49/class-questions.md)｜[老师建议复习什么](lessons/lesson-49/homework.md)。11月30日：工作表达、给钱句里的直接与间接宾语、de calidad、ocuparse de、sobre三义。科目词以识别为主，主动会说两个即可；未确认新增正式作业。整理稿报告00:01—63:45，未核听原音，右栏不补猜。[本课词汇及薄弱项](vocabulary.md#第-49-课)。
+- 最新课程：[第50课La Casa Roja的作息、钟点和出门](lessons/lesson-50/class-questions.md)｜[朗读《La Casa Roja》](lessons/lesson-50/homework.md)。12月2日：动作钟点与约略时间、醒来变位、一天与每天，以及“不常出门”和“从不出门”的区别。课堂讲到no salimos mucho por ahí；朗读作业的屏幕指定终点未明确。整理稿报告00:01—60:55，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-50-课)。
+
+- 前课内容：[第49课La Casa Roja：工作、收入与接待住客](lessons/lesson-49/class-questions.md)｜[老师建议复习什么](lessons/lesson-49/homework.md)。11月30日：工作表达、给钱句里的直接与间接宾语、de calidad、ocuparse de、sobre三义。科目词以识别为主，主动会说两个即可；未确认新增正式作业。整理稿报告00:01—63:45，未核听原音，右栏不补猜。[本课词汇及薄弱项](vocabulary.md#第-49-课)。
 
 - 前课内容：[第48课Juan的早晨与起居动词](lessons/lesson-48/class-questions.md)｜[背前半单词与下次朗读](lessons/lesson-48/homework.md)。11月26日：从读高中讲到早餐、送弟妹及乘公交，重点是起居代词和早晚表达。作业词表的前半分界未明确。整理稿报告00:09—65:35，本次未核听原音，未确认有新的独立课文听力。[本课词汇及薄弱项](vocabulary.md#第-48-课)。
 
