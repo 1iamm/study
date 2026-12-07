@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第50课La Casa Roja的作息、钟点和出门](lessons/lesson-50/class-questions.md)｜[朗读《La Casa Roja》](lessons/lesson-50/homework.md)。12月2日：动作钟点与约略时间、醒来变位、一天与每天，以及“不常出门”和“从不出门”的区别。课堂讲到no salimos mucho por ahí；朗读作业的屏幕指定终点未明确。整理稿报告00:01—60:55，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-50-课)。
+- 最新课程：[第51课La Casa Roja结尾与口语复查](lessons/lesson-51/class-questions.md)｜[作业状态与下节听力](lessons/lesson-51/homework.md)。12月6日：复查现在完成时，讲到课文结尾，重点是encontrar／jugar变位、acostarse和频率表达。未确认新增作业，教材听力安排到下节。整理稿报告00:16—66:07，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-51-课)。
+
+- 前课内容：[第50课La Casa Roja的作息、钟点和出门](lessons/lesson-50/class-questions.md)｜[朗读《La Casa Roja》](lessons/lesson-50/homework.md)。12月2日：动作钟点与约略时间、醒来变位、一天与每天，以及“不常出门”和“从不出门”的区别。课堂讲到no salimos mucho por ahí；朗读作业的屏幕指定终点未明确。整理稿报告00:01—60:55，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-50-课)。
 
 - 前课内容：[第49课La Casa Roja：工作、收入与接待住客](lessons/lesson-49/class-questions.md)｜[老师建议复习什么](lessons/lesson-49/homework.md)。11月30日：工作表达、给钱句里的直接与间接宾语、de calidad、ocuparse de、sobre三义。科目词以识别为主，主动会说两个即可；未确认新增正式作业。整理稿报告00:01—63:45，未核听原音，右栏不补猜。[本课词汇及薄弱项](vocabulary.md#第-49-课)。
 
