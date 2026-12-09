@@ -2,7 +2,7 @@
 
 > 最新补录作答：**第47课代词位置书面作业19/22**（11月27日补录已批改答案）。代词位置和动词原形选择正确，三处拼写或用词进入[第47课拼写复习](#lesson47-homework-spelling)。第37课过去分词作业补答后12/15，第7—9题仍在[课后纠错队列](#lesson37-homework-20261026)；不重复计错。
 
-> 最新更新：**2026-12-06第51课**。《La Casa Roja》讲到结尾；复查现在完成时，重点为buscar／encontrar、jugar变位、上网、acostarse与频率表达。未确认新作业，教材听力下节继续；整理稿报告00:16—66:07，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
+> 最新更新：**2026-12-08第52课**。《La casa de Juan》听力做到结尾，部分分句跳过；新增交通主题，复查gustar与acostarme、命令式和听辨。继续朗读本篇；下节检查-er／-ir命令式。整理稿报告00:04—63:02，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
 
 > 收录课堂中已明确学到或已明确说明语义的单词、短句与表达，以及你明确要求记录的课后纠错；AI 补充表达单独注明来源。各课模块按课次倒序排列，最新一课插在最前；不将仅用于发音示范、但未讲词义的例词混入本表。
 >
@@ -10,35 +10,66 @@
 >
 > 复习安排：新普通词至少进入后续 1 次复习，新重点／核心词至少 2 次；旧词第 1／2／3／4 次及以上遗忘，分别安排后续 2／3／4／5 次复习。高频、核心或会阻碍后续学习的内容增加 1 次，最多 5 次；累计第 4 次及以上遗忘时，连续两次回答正确后才能退出重点队列。同一词在同一节课反复忘记只增加一次累计遗忘课次，但要记录本节重复次数。`复习安排` 同时填写“重要性；计划 N 次；已正确 N 次；待 N 次”；仅生成题目不算完成，后续实际回答正确才结算，答错则新增遗忘课次并重新计算。
 
+## 第 52 课
+
+课堂日期2026-12-08，整理于12月9日。[课堂、听力与语法](lessons/lesson-52/class-questions.md)｜[朗读与下节检查](lessons/lesson-52/homework.md)。次数为计划／独立正确／待；历史按能力承接，提示、跟读及手记校订不计独立通过。每课只新增一个同项困难课次；同轮出现多次但具体次数不明时不猜。
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| cerrar与cerrado | 关上／关着的。 | 原形cerrar；La tienda está cerrada说状态。 | 旧原形·第三个可定位提取或辨义困难课次 | cerrar第21课；状态第36课 | 第36、43课有提取或开关辨义困难；52课1轮，先答cerrado，明确表示忘了cerrar后恢复。未错用状态句，旧命令式错误不混算。 | 原形核心重新5／0／5；状态、命令式同轮分测。 |
+| A la gente le gusta… | 人们喜欢…… | gente按单数用le；复数personas用les。是否用gustan看被喜欢的事物。 | 旧结构·集合名词代词配合仍弱 | gente第33课；本句同类搭配第38、51课 | 第38、48、51课的多数人或活动句有困难；52课1轮，gente附近尝试les gusta，老师纠正，不补造完整原答或重置gente词义。 | 组句核心沿5／0／5；集合与普通复数分测同轮。 |
+| todos los fines de semana | 每个周末。 | fin变fines；也可说cada fin de semana。 | 旧周末词组·频率搭配需帮助 | 单数第38课；惯常复数第51课 | 第51课los fin是明确复数错误；第52课单数正确，todos及完整词组需提示，1轮；不把Finis转写算新错拼。 | 复数与频率沿重点3／0／3；单数原1／1／0保留。 |
+| el cine／la cena | 电影院／晚餐。 | cine也指电影艺术；一部影片是una película。 | 旧词·近形辨析未稳 | cine第15课；cena第14课 | cine第33课明确忘，34课独立区分cine与película。52课对cine和cena提取不稳，原答不清；不推翻película旧成功。cenar拼读、释义进步见前课原行。 | 近形对照2／0／2；旧表各分项分测。 |
+| encontrar；encontrarse con | 找到；遇见、见面。 | 找到用encontrar；与人见面用encontrarse con，不直译se。 | 旧新学项·原形及变位薄弱；搭配明确记 | 第51课对照与变位 | 51课需提示认识课文结构并复查词干；52课1轮，encontrar提示后恢复，整组逐项不清。encontrarse原形直接答对，se及con仍需讲解。 | 提取重点3／0／3；变位和介词沿核心3／0／3同轮。 |
+| jugar的现在时 | 玩、打球或打牌的变位。 | juego、juegas、juega、jugamos、jugáis、juegan。 | 旧变位·需提示 | jugar a第28课；整组现在时第51课 | 30课的词义提取与写成jugal另记；51课造句错用原形，52课变位1轮需提示，末项词尾待确认。不认定六项错，也不把打牌整句近音算完全独立通过。 | 变位及整句沿核心3／0／3；牌义不重置。 |
+| charlar；navegar；cosas así | 闲聊；本句指浏览；诸如此类。 | charlar con alguien；navegar por internet；cosas así整体理解。 | 旧词·提取与拼写分测 | 第51课 | 52课charlar多次尝试并自述写错，具体错形和次数不明；navegar提取不流畅，por internet独立答对；cosas así提示后恢复，不认定读成casas。课文原en internet仍保留。 | charlar词形3／0／3；navegar动词、cosas así各沿2／0／2；por搭配成功更新原行。 |
+| Me gusta acostarme. | 我喜欢上床睡觉。 | gusta前的me表示喜欢者；acostar后面的me表示谁上床。 | 本课新应用·实际代词错配 | acostarse第51课；原形后代词的对照第43、47课 | 52课原答Me gusta acostarse，纠正后追问两处代词和位置，1轮；不把51课词义及词干困难重复计为同一种错。 | 两处代词与组句核心3／0／3；旧词义、词干另测。 |
+| a veces | 有时。 | 不等于a menudo（经常）。 | 旧表达·词形提取弱 | 第10课 | 第51课答成经常；52课a veces词形提取困难，不称再错同一语义。a menudo意义答对；frecuentemente是否多说a待确认，不另判错。 | a veces沿重点3／0／3；和频率组同轮。 |
+| Navidad；cumpleaños | 圣诞节；生日。 | Navidad首字母大写；cumpleaños保留ñ和末尾s。 | 旧节日词弱；生日明确忘记并要求记 | Navidad第47课明确释义；cumpleaños第46课 | 48课祝福语有进步，52课Navidad跟读、cumpleaños明确忘记后恢复（跨课可定位第1次，本课1轮）；46课是新学后同课遗忘。手记compleaños单列不加错。 | Navidad提取沿2／0／2；cumpleaños重点3／0／3。 |
+| Este es un reloj…／Este reloj es… | 这是一块表……／这块表…… | este可独立指代或修饰名词；另起句用Es para toda la vida。 | 旧结构·名词冠词及谓语不稳 | 指示第12课、独立用法第18课；手表语境第18、22课 | 52课原答Este es reloj de calidad，1轮；追问是否需要es。para toda la vida能独立提取，不算旧短语再次遗忘。 | 结构重点3／0／3；单独练指代和冠词。 |
+| canta、cante、cantemos、cantad、canten | 唱歌的肯定命令式。 | 分别对应tú、usted、nosotros、vosotros、ustedes；不能把陈述式cantamos当成号召。 | 旧-ar规则·新动词应用明确忘记 | 规则第21课；mirar复查第35课；cantar词义第51课 | 52课词义答出，明确忘了命令式，1轮；35课mirar的应用困难另保留，不按五个形式各计错。cantamos是手记，不作可靠课堂原答。 | 形式与人称核心4／0／4；词义进步更新旧行。 |
+| toda su familia vive en ella | 他全家住在这所房子里。 | familia是阴性单数，toda和vive都配单数；ella回指casa。 | 旧课文·连读和一致关系听辨弱 | 课文第47课，实际听辨本课有证据 | 52课在同一听力轮反复把toda su听成带复数尾音，并难辨vive；精确次数不明。不是每个成分的语义都忘了。 | 听辨与语法校验核心3／0／3。 |
+| menor(es) que；ya | 年龄比……小；本文“已经”。 | Son menores que él；ya muy mayores不译成too。 | 旧年龄比较和ya语境听辨弱 | menor比较第47课；ya第2课 | 本课听出接近menores但需要对照释义，不能与第49课minoría误答合算；ya明确错解，首次可定位该语境辨义失败，1轮。 | menor语境沿2／0／2；ya辨义核心3／0／3。 |
+| todos los días／todo el día | 每天／一整天。 | 前者频率、后者持续；听短促的el。 | 旧搭配·第4个相关困难课次；本课新听辨证据 | día第3课；频率用法第41课；本组对照第50课 | 41、46、50课相关困难；52课先把“每天”译成“一整天”，后面反复漏听el，两种表现分记各一轮，内部次数不明，不又计día性别错误。 | 搭配核心5／0／5，连续两次独立正确后退出重点；el听辨3／0／3同轮。 |
+| regresar a casa | 回家。 | regresa表示他／她返回。 | 课文用法·词形听出与理解需重播 | 第48课截图背景；第52课首次可追溯词义教学 | 尾句需老师解释“返回”和重听；未核实旧课regresar正式教学，不能挪用volver的失败次数。 | 听辨与释义重点2／0／2。 |
+| ir a pie；ir en bicicleta／moto／tren／avión | 步行；骑车／乘车或飞机。 | 方式用en，步行固定a pie；el pie；la moto。 | 本课可追溯搭配·旧交通词不重复登记 | tren／avión第33课；bicicleta第13课作业；本组方式对照第52课 | 本课明确讲步行并练自行车、摩托车；火车、飞机搭配为规范对照，不称独立作答。手记el moto校为la moto。 | 方式与目的地对照核心2／0／2；冠词同轮分测。 |
+| la puerta／el puerto／el aeropuerto | 门／港口／机场。 | 记三个词的完整拼写与冠词。 | 近形组·老师集中复查 | puerta第21课题面；puerto第36课明确记录；aeropuerto第33课 | puerto第36、37课明确混淆；52课组提取困难，具体互换对象与发音待确认，不能给三词各计新错。 | puerto沿3／0／3；组辨析重点3／0／3，同轮。 |
+| coche／carro | 汽车的地区用法。 | 西班牙常见coche，不少拉美地区常见carro；caro是贵的。 | 旧汽车词·本课新地区对照 | coche第8课材料；本地区对照第52课 | 学生能联系学过的汽车词；caro来自手记校订，不当课堂明确错答。 | 地区用法普通1／0／1，不重建旧coche词义。 |
+| agradable（对照alegre） | 令人愉快的（对照高兴的、欢快的）。 | Un viaje agradable＝愉快的旅程。 | 新辨析·老师要求区分 | alegre第11课；agradable及本对照第52课 | 主动询问是否同义，老师区分；不算alegre旧情绪词义又忘。 | 近义辨析重点2／0／2。 |
+| ecológico／económico | 环保的／经济实惠的。 | 注意重音在ló与nó；交通主题中的评价词。 | 新对照·本课明确混义 | económico省钱义第18课；ecológico与本对照第52课 | 52课最初将环保理解为经济，提示后恢复，1轮；不倒推此前学过ecológico。 | 辨义重点2／0／2，拼写同轮。 |
+| saludable／sano | 有益健康的／健康的。 | 只是本课入门对照，两者能重叠，例如comida sana。 | 旧词新对照·课末初讲 | saludable第40课；sano本义第52课可追溯 | 课末解释后尝试回答，不能确认独立掌握；41课saludable的遗忘保留，本课不新增确定遗忘。 | 新对照普通1／0／1；saludable提取沿2／0／2；详学留待下节。 |
+
+第52课的独立正确仅按能力更新旧行；例如cenar拼读正确不代替盲听，estación de tren答对不等于地点整句已独立写对。bailar原形第32课题面已有，本课命令式答案待确认，不逐项计错；invitado/a课堂讲了“受邀的”，具体学生词形不清，不记为遗忘。rápido、cómodo为旧义复现，不重建词条。
+
 ## 第 51 课
 
 课堂日期2026-12-06，整理于12月7日。[课堂与语法](lessons/lesson-51/class-questions.md)｜[作业状态与下节听力](lessons/lesson-51/homework.md)。复习次数为计划／独立正确／待；同一问题一课只计一次，准确重复次数不明时只记可确认的轮数。提示、跟读、规范例句与手记校订不结算。
 
 | 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
 | --- | --- | --- | --- | --- | --- | --- |
-| ¿Cómo te llamas? | 你叫什么名字？ | llamas对应tú；听辨单测，不重建整组自我介绍。 | 旧句·听辨需帮助 | 第4课 | 第43课难点是第三人称和原形；本课开场llamas需提示，1轮，不合算成该题第2次同型错。 | 听辨重点2／0／2；旧构句同轮分测。 |
+| ¿Cómo te llamas? | 你叫什么名字？ | llamas对应tú；称usted可问¿Cómo se llama?。 | 51课听辨需帮助；52课两种口头问法独立正确 | 第4课 | 第43课难点是第三人称和原形；51课开场llamas需提示1轮。52课（12月8日）分别独立问出tú和usted两句，获肯定。 | 两种问名口头构句记正确1轮；听辨仍2／0／2，未测整表。 |
 | haber＋过去分词 | 表达已做过的事。 | he、has、ha、hemos、habéis、han后接estudiado等；分词不随主语改变。 | 旧核心·整组仍未独立完成；明确记 | 第43课系统教学 | 44课调用、46课hemos、47课整表不全、51课整组只想起部分，是4个相关困难课次；本课1轮，不能给六项各计一次。estudiado需老师给出，不确认具体错拼。 | 整表优先5／0／5；独立背表、分词和造句分测同轮。 |
 | el mes／los meses；más de／menos de | 月／几个月；超过／少于。 | más de tres meses；三天例子来自手记迁移。 | 月份形式需帮助；旧数量结构复查 | mes组第51课明确可追溯；数量界限第25课提纲、第26课释义 | 开场卡在mes／meses及数量结构，提示后理解“超过”，无可靠新错义或独立通过；más de第26、37、41课问题保留。 | 月份单复数2／0／2；más de沿核心5／0／5、menos de沿3／0／3同轮。 |
-| trabajar en español／con los españoles | 用西语工作／与西班牙人共事。 | en引出语言，con引出共事对象。 | 语言与对象区分·本课造句仍弱 | 本组第51课；国籍和语言旧 | 原答近音失真；手记con español为学习线索，老师示范与人一起，规范对照不算逐字原答。 | 整句重点2／0／2。 |
+| trabajar en español／con los españoles | 用西语工作／与西班牙人共事。 | en引出语言，con引出共事对象。 | 51课造句弱；52课介词辨析有独立成功 | 本组第51课；国籍和语言旧 | 51课原答近音、手记con español；52课（12月8日）主动解释en与con的区别并说出Trabajo con los españoles，未确认独立输出en的完整目标句。 | 介词辨析记正确1轮；con口头整句2／1／1，en整句另测。 |
 | A la mayoría de la gente le gusta… | 大多数人喜欢做…… | a引出喜欢者；le回指集合，复数喜欢者可用les；活动用gusta。 | 旧结构·多数人造句未独立完成 | gustar第20课；多数人同结构第38课 | 38、48课类似活动句需提示；本课1轮，有漏冠词及遗漏喜欢者结构的表现，补充后未验完整重答。mayoría能说出，不增词义遗忘。 | 整句核心沿5／0／5，与第31课错题同轮。 |
-| gemelo/a；suegra／suegro | 双胞胎之一；配偶的母亲／父亲。 | las gemelas；mi suegra指岳母或婆婆。 | 旧词·亲属词提取不稳 | gemelo族第49课；suegra第49课、suegro首学未核实 | 49课首次讲gemelas；50课尝试不清，本课gemelo需提示，为首次可确认跨课提取困难。岳父母同组1轮提示，原答不清，不分别虚计。 | gemelo提取重点3／0／3；岳父母词形对照2／0／2。 |
+| gemelo/a；suegra／suegro | 双胞胎之一；配偶的母亲／父亲。 | las gemelas；mi suegra指岳母或婆婆。 | 旧词·亲属词提取不稳 | gemelo族第49课；suegra第49课、suegro首学未核实 | 49课首次讲gemelas；50课尝试不清，51课gemelo需提示，为首次可确认跨课提取困难。岳父母同组1轮提示。52课（12月8日）gemelo近音不清，不新计发音错误或独立通过。 | gemelo提取重点3／0／3；岳父母词形对照2／0／2。 |
 | agricultor/a | 农民。 | 本课只追踪口头发音；具体音位未可靠核实。 | 旧词·本课明确表示难发音 | 第49课 | 第50课词形支持与本课发音分开；本课1轮受指导，不新增词义遗忘。 | 发音单测2／0／2。 |
 | los fines de semana | 每逢周末、周末通常…… | 变的是fin：los fines；cada fin de semana用单数。 | 熟词新薄弱点·复数 | 单数第38课；第39课口头提取通过 | 51课实际说los fin de semana，同轮反复，准确次数不明；首次可定位本组合复数错误，不改旧单数1／1／0。 | 复数与使用重点3／0／3。 |
-| un poco más tarde | 晚一点、稍后。 | `Podemos hablar un poco más tarde.`；不等于llegar tarde。 | 旧表达·本课错义 | 第50课本句；比较结构第13课 | 50课要拆省略；本课1轮译成迟到，纠正为晚一点；不把两课记成完全相同错误。 | 语境辨义重点3／0／3，比较整句同轮。 |
-| por eso；poder／podemos | 因此；能／我们能。 | 前者引结果；podemos后接原形。 | 旧项·提示后恢复 | por eso第49课明确语境；poder第18课 | por eso自述熟悉但未直接给释义；poder原形靠提示，不能断定变位表又错。第18课两个复数形式的成功保留。 | 连接义沿2／0／2；poder沿变位3／1／2、原形2／0／2同轮分测。 |
+| un poco más tarde | 晚一点、稍后。 | `Podemos hablar un poco más tarde.`；不等于llegar tarde。 | 51课错义；52课独立提取正确 | 第50课本句；比较结构第13课 | 50课要拆省略；51课1轮译成迟到。52课（12月8日）独立答出un poco más tarde，未测比较整句。 | 短语语境与提取重点3／1／2，比较整句另测。 |
+| por eso；poder／podemos | 因此；能／我们能。 | 前者引结果；podemos后接原形。 | 旧项·提示或局部恢复 | por eso第49课明确语境；poder第18课 | 51课por eso与poder原形需提示；52课（12月8日）por eso提示后借therefore理解，poder中间四形可辨，首尾待确认，不判整表通过或逐项错误。第18课复数形式的成功保留。 | 连接义沿2／0／2；poder沿变位3／1／2、原形2／0／2同轮分测。 |
 | dedicarse **a** | 从事、负责…… | se dedican a los huéspedes。 | 旧结构·介词提取弱 | 第5课；住客场景第50课 | 第50课改述复数不稳；第51课介词a需要提示，1轮，不当作再错一次复数。 | 介词重点3／0／3；复数沿旧2／0／2同轮。 |
-| cenar；comer的餐次 | 吃晚饭；comer泛指吃，也可指吃午饭。 | 晚餐用cenar，单有comer不能推出晚饭。 | 旧词·听辨／语境分测 | cenar第21课已有；comer第9课，午饭义第29课可追溯 | cenar本课先听不出、见字认出，1轮；21、29、50课的提取失败不加成4次同能力。comer本课把餐次误作晚饭，1轮；旧变位和一般词义不重置。 | cenar听辨重点3／0／3；原提取4／0／4；comer餐次对照2／0／2，同轮分测。 |
+| cenar；comer的餐次 | 吃晚饭；comer泛指吃，也可指吃午饭。 | 晚餐用cenar，单有comer不能推出晚饭。 | 51课听辨弱；52课拼读与释义正确 | cenar第21课已有；comer第9课，午饭义第29课可追溯 | 51课cenar先听不出、见字认出，1轮；21、29、50课的提取失败与该听辨不同。51课comer餐次误作晚饭。52课（12月8日）cenar拼读C-E-N-A-R并正确释义。 | cenar听辨3／0／3；旧提取4／1／3，另记拼读正确1轮；comer餐次2／0／2。 |
 | allí | 那里。 | 本课仅优先记这一形式。 | 旧必记表达·本次再强调 | 第30课 | 课堂询问地点表达，未出现可单独确认的allí错答，不新计遗忘。 | 沿重点2／0／2。 |
 | buscar／encontrar／encontrarse con | 寻找／找到／遇见、见面。 | encuentro、encuentras、encuentra、encontramos、encontráis、encuentran。 | 新可追溯对照·明确重点 | buscar第14课作业已有；本对照与encontrar词干变位第51课 | 未直接认出课文结构，只想起一个保留o的变位，老师指出两个。整组1轮，不判六项各错或buscar旧义忘记。 | 区分与变位核心3／0／3，同轮分测。 |
 | jugar a las cartas；jugar的现在时 | 打牌。 | juego、juegas、juega、jugamos、jugáis、juegan；纸牌义在本课。 | 此搭配和纸牌义新可追溯；明确记变位 | jugar a第28课；carta信第14课、菜单第41课；纸牌义及本变位教学第51课 | 不知纸牌义；回答原因用原形而需变位，1轮；手记“只有juego变”另校，不算课堂新增错。第30课旧提取和旧书写错误另算。 | 牌义及搭配重点2／0／2；变位与整句核心3／0／3。 |
 | charlar con；el huésped／los huéspedes | 与……闲聊；住客。 | Charlamos con nuestros huéspedes. | charlar搭配新可追溯；住客旧词需帮助 | charlar第51课；huésped第49课 | 课堂尝试说搭配，住客词老师补；第50课也曾支持，原答不清不虚计两次明确忘词。 | 搭配重点2／0／2；住客旧提取沿2／0／2。 |
-| navegar por internet；cosas así | 上网浏览；诸如此类的事。 | 课文是navegar en internet；老师优先推荐por。固定说cosas así。 | 本课新可追溯搭配·老师强调 | 第51课；cosa／algo旧 | 不认得navegar的新语境；反复追问cosas así后开始理解，未完成独立重测。 | 搭配各重点2／0／2。 |
+| navegar por internet；cosas así | 上网浏览；诸如此类的事。 | 课文是navegar en internet；老师优先推荐por。固定说cosas así。 | 51课新搭配；52课por internet独立正确 | 第51课；cosa／algo旧 | 51课不认得navegar的新语境，cosas así反复问后理解；52课（12月8日）独立答出por internet，navegar词形及cosas así仍未独立通过。 | por搭配重点2／1／1；动词提取与cosas así各2／0／2。 |
 | acostarse／me acuesto | 上床睡觉／我上床。 | 现在时o→ue，我们／你们保留o。 | 本课新可追溯·明确记 | 第51课 | 先没认出原形并与过去分词混淆，解释后恢复，不算旧词遗忘。 | 词义、变位核心3／0／3，同轮分测。 |
 | cepillarse los dientes | 刷牙。 | 按主语换反身代词，如me cepillo los dientes。 | 旧搭配·首次可定位提取失败 | 第48课 | 本课表示没印象，提示后恢复，1轮，不给词根和身体部位分别算错。 | 提取重点3／0／3。 |
-| a veces／a menudo／frecuentemente | 有时／经常／经常。 | `A veces me acuesto tarde.` 与 `A menudo me acuesto tarde.` 频率不同。 | 旧a veces错义；经常表达重点 | a veces第10课，39课再要求；a menudo第46课整理例、第51课明确教学；frecuentemente第51课 | 本课把a veces说成经常，1轮；39课无明确遗忘，不计第二次。a menudo下节是否检查待确认。 | a veces辨义3／0／3；两项“经常”各2／0／2，同轮。 |
+| a veces／a menudo／frecuentemente | 有时／经常／经常。 | `A veces me acuesto tarde.` 与 `A menudo me acuesto tarde.` 频率不同。 | 51课a veces错义；52课a menudo意义答对 | a veces第10课，39课再要求；a menudo第46课整理例、第51课明确教学；frecuentemente第51课 | 51课把a veces说成经常1轮，39课无明确遗忘；52课（12月8日）a menudo独立说出释义，不抵扣a veces，frecuentemente原答待确认。 | a veces沿3／0／3；a menudo词义2／1／1；frecuentemente2／0／2。 |
 | feliz → felices；aburrido/a | 幸福的（复数）；无聊、乏味。 | somos felices；una vida aburrida／Estoy aburrido/a（编者对照）。 | 旧feliz的复数语境；本课枯燥义用词 | feliz第47课；本复数语境及aburrido/a第51课可追溯 | 借祝福语理解felices；“枯燥”表达卡住，原答词形待确认。不重建祝福语或vida的旧词义。 | 复数普通1／0／1；枯燥义表达重点2／0／2。 |
-| toda la vida／para toda la vida | 一辈子／供一生使用。 | 后者在手表语境突出用途和使用期限。 | 旧组合·再次需要语境解释 | 第18课；第22课课后曾误解 | 第22课课后误解独立保留；本课问为什么能指“用很久”，解释后理解，原答不清，不虚计同型误答。 | 搭配沿2／0／2，不重开vida两义。 |
-| cantar | 唱歌。 | `Me gusta cantar.` | 新可追溯·明确记 | 第51课 | 音乐段老师要求记，学生跟读未独立产出。 | 重点2／0／2，词义与拼写分测。 |
+| toda la vida／para toda la vida | 一辈子／供一生使用。 | 后者在手表语境突出用途和使用期限。 | 旧组合·第52课短语提取成功 | 第18课；第22课课后曾误解 | 第22课课后误解独立保留；51课问为什么能指“用很久”，解释后理解。52课（12月8日）单独答出para toda la vida，手表整句仍不稳。 | 短语提取2／1／1，完整句另测，不重开vida两义。 |
+| cantar | 唱歌。 | `Me gusta cantar.` | 第51课要求记；第52课词义独立正确 | 第51课 | 51课跟读未独立产出；52课（12月8日）独立答出cantar，命令式明确忘记，单列第52课专项。 | 口头词义及词形重点2／1／1，拼写另测。 |
 
 第51课独立答出diseñadora、`Quiero ser`和salgo的局部成功记录在下方第50课原行，不复制词条。cocinar口头正确不结清第47课书写错题；calidad／cantidad能借英语区分、huerto当堂答出，记录进步但不外推到拼写或整句。poner的基本放置义第12课已有，本次作讲解例，不判新学或遗忘。`por ahí`及`bastante tarde`只作课文语境说明。
 
@@ -744,7 +775,7 @@ fin de semana独立成功直接更新第38课原行；colegio已有词义成功�
 | viajar／viaje／turismo | 旅行（动词）／旅行（名词）／旅游、旅游业。 | 本课turismo偏旅游行业；名词与动词不是彼此的人称变位。 | 旧词组·一轮提取困难，具体目标未完全确定 | viajar第26课；viaje第9课；turismo第7课 | 27:30—28:06混想到trabajo、说没想起来后提示恢复；不能给三词各计遗忘。记录第33课组级困难，不硬加viajar单词累计第2次。 | viajar沿核心3／0／3，词性对比同轮；进一步独立测目标再细分。 |
 | trabajar／trabajo | 工作（动词原形）／工作（名词），也可为“我工作”。 | 依句子判断trabajo身份，不一概称名词。 | 旧词·词形词性对比 | 第6课 | 本课师生均有写法/词形混淆线索，准确个人原答不可靠，不判新增明确错；第7、9、17课历史问题保留。 | 沿第26课核心5／1／4；随旅行词性同轮辨析，不另设遗忘次数。 |
 | **agencia**／agencia de viajes／oficina de turismo | 代理机构／旅行社／旅游咨询处。 | 问路语境优先理解咨询处，不能一律译政府旅游局。 | agencia旧词首次可定位忘记；咨询处旧讲义复现 | agencia第8课；oficina de turismo第21课讲义 | 31:20后明确没印象、查询恢复，1轮；不计独立正确。 | agencia重点2／0／2，机构搭配同轮练。 |
-| estación／estación de tren | 车站、季节／火车站。 | 依上下文选义，想到季节不等于错词。 | 旧词多义辨析＋新搭配 | estación第29课；火车站本课首次可追溯 | 34:24后提示语境理解，不确定独立成功，不给旧义再记错。 | 旧词1／0／1，新搭配普通1／0／1同轮。 |
+| estación／estación de tren | 车站、季节／火车站。 | 依上下文选义，想到季节不等于错词。 | 第52课火车站搭配独立正确 | estación第29课；火车站第33课首次可追溯 | 33课34:24后提示语境理解；52课（12月8日）独立答出estación de tren。规范目的地句须检查冠词，不因此判整句通过。 | 火车站口头搭配1／1／0；旧词多义1／0／1保留。 |
 | tren／metro／avión／taxi | 火车／地铁／飞机／出租车。 | 本组用el；avión有重音。 | 新可追溯交通词组 | 第33课（未定位更早明确词义教学） | 跟读或老师直接提供；不能推测过去已经忘了。 | 各普通1／0／1；一组轮换，不叠成四轮必背。 |
 | autobús | 公交车。 | 阳性el autobús，注意西语发音及ú；具体错音未可靠恢复。 | 旧词·首次可定位发音纠正 | 第9课背诵材料 | 本课受英语影响被要求重新读，1组纠音；不推断词义忘记。 | 发音重点2／0／2，词义未错不重置。 |
 | más o menos | 大约、差不多、或多或少。 | 回答不确定数量等依语境理解。 | 旧表达·部分释义正确 | 第18课 | 本课说“或多或少”是合法含义，老师补口语用法；不追加遗忘或外推全搭配通过。 | 原核心3／0／3保留，记进步。 |

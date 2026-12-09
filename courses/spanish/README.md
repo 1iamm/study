@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第51课La Casa Roja结尾与口语复查](lessons/lesson-51/class-questions.md)｜[作业状态与下节听力](lessons/lesson-51/homework.md)。12月6日：复查现在完成时，讲到课文结尾，重点是encontrar／jugar变位、acostarse和频率表达。未确认新增作业，教材听力安排到下节。整理稿报告00:16—66:07，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-51-课)。
+- 最新课程：[第52课《La casa de Juan》听力与交通方式](lessons/lesson-52/class-questions.md)｜[朗读作业与下节命令式检查](lessons/lesson-52/homework.md)。12月8日：《La casa de Juan》课堂听力做到结尾，非逐句精听；复查gente、gustar与acostarse及肯定命令式，开始交通主题。整理稿报告00:04—63:02，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-52-课)。
+
+- 前课内容：[第51课La Casa Roja结尾与口语复查](lessons/lesson-51/class-questions.md)｜[作业状态与下节听力](lessons/lesson-51/homework.md)。12月6日：复查现在完成时，讲到课文结尾，重点是encontrar／jugar变位、acostarse和频率表达。未确认新增作业，教材听力安排到下节。整理稿报告00:16—66:07，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-51-课)。
 
 - 前课内容：[第50课La Casa Roja的作息、钟点和出门](lessons/lesson-50/class-questions.md)｜[朗读《La Casa Roja》](lessons/lesson-50/homework.md)。12月2日：动作钟点与约略时间、醒来变位、一天与每天，以及“不常出门”和“从不出门”的区别。课堂讲到no salimos mucho por ahí；朗读作业的屏幕指定终点未明确。整理稿报告00:01—60:55，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-50-课)。
 

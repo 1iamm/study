@@ -4,6 +4,7 @@
 
 | 课次 | 课中问题与知识点 | 课后作业 |
 | --- | --- | --- |
+| 第 52 课 | [《La casa de Juan》听力与交通方式](lesson-52/class-questions.md) | [继续朗读；下节检查-er／-ir命令式](lesson-52/homework.md) |
 | 第 51 课 | [La Casa Roja结尾与口语复查](lesson-51/class-questions.md) | [未确认新作业；下节继续听力](lesson-51/homework.md) |
 | 第 50 课 | [La Casa Roja的作息、钟点和出门](lesson-50/class-questions.md) | [朗读《La Casa Roja》](lesson-50/homework.md) |
 | 第 49 课 | [La Casa Roja：工作、收入与接待住客](lesson-49/class-questions.md) | [明确复习要求；未确认新作业](lesson-49/homework.md) |
