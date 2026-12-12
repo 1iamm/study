@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第52课《La casa de Juan》听力与交通方式](lessons/lesson-52/class-questions.md)｜[朗读作业与下节命令式检查](lessons/lesson-52/homework.md)。12月8日：《La casa de Juan》课堂听力做到结尾，非逐句精听；复查gente、gustar与acostarse及肯定命令式，开始交通主题。整理稿报告00:04—63:02，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-52-课)。
+- 最新课程：[第53课交通口语、命令式与「早点来」](lessons/lesson-53/class-questions.md)｜[朗读补发与下节检查](lessons/lesson-53/homework.md)。12月10日：学到Unidad 4, Texto 2的早起与Ven pronto；《La casa de Juan》自述已读、待补发。下节再查星期与hablar肯定命令式。[本课词汇](vocabulary.md#第-53-课)。
+
+- 前课内容：[第52课《La casa de Juan》听力与交通方式](lessons/lesson-52/class-questions.md)｜[朗读作业与下节命令式检查](lessons/lesson-52/homework.md)。12月8日：《La casa de Juan》课堂听力做到结尾，非逐句精听；复查gente、gustar与acostarse及肯定命令式，开始交通主题。整理稿报告00:04—63:02，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-52-课)。
 
 - 前课内容：[第51课La Casa Roja结尾与口语复查](lessons/lesson-51/class-questions.md)｜[作业状态与下节听力](lessons/lesson-51/homework.md)。12月6日：复查现在完成时，讲到课文结尾，重点是encontrar／jugar变位、acostarse和频率表达。未确认新增作业，教材听力安排到下节。整理稿报告00:16—66:07，未核听原音。[本课词汇及薄弱项](vocabulary.md#第-51-课)。
 
