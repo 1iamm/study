@@ -4,6 +4,7 @@
 
 | 课次 | 课中问题与知识点 | 课后作业 |
 | --- | --- | --- |
+| 第 54 课 | [旅行偏好、两种 lo 与优劣比较](lesson-54/class-questions.md) | [口语要求与上次任务回查](lesson-54/homework.md) |
 | 第 53 课 | [交通理由、命令式与早到](lesson-53/class-questions.md) | [补发上节文章；下节检查星期与hablar](lesson-53/homework.md) |
 | 第 52 课 | [《La casa de Juan》听力与交通方式](lesson-52/class-questions.md) | [继续朗读；下节检查-er／-ir命令式](lesson-52/homework.md) |
 | 第 51 课 | [La Casa Roja结尾与口语复查](lesson-51/class-questions.md) | [未确认新作业；下节继续听力](lesson-51/homework.md) |
