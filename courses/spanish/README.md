@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第55课四种 se、代词与旅行课文](lessons/lesson-55/class-questions.md)｜[作业批改 10/10 与复习要求](lessons/lesson-55/homework.md)。12月17日：读到海滩段口号，区分关门动作与门的状态。12月22日四种 se 辨析全对，另背上节旅行词表未熟部分。[本课词汇](vocabulary.md#第-55-课)。
+- 最新课程：[第56课进城与回乡、定语从句和动词变位](lessons/lesson-56/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-56/homework.md)。12月22日：读到 vive de la tierra，辨认 que 指代的人群。下次再考 cerrar，未确认新增书面或朗读作业。[本课词汇](vocabulary.md#第-56-课)。
+
+- 前课内容：[第55课四种 se、代词与旅行课文](lessons/lesson-55/class-questions.md)｜[作业批改 10/10 与复习要求](lessons/lesson-55/homework.md)。12月17日：读到海滩段口号，区分关门动作与门的状态。12月22日四种 se 辨析全对，另背上节旅行词表未熟部分。[本课词汇](vocabulary.md#第-55-课)。
 
 - 前课内容：[第54课旅行偏好、两种 lo 与优劣比较](lessons/lesson-54/class-questions.md)｜[口语要求与上次任务回查](lessons/lesson-54/homework.md)。12月14日：读到第四段参观古迹的第一句。星期顺序口述通过，hablar 命令式末项待确认。未确认新增提交任务。[本课词汇](vocabulary.md#第-54-课)。
 

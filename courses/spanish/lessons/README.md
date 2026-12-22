@@ -4,6 +4,7 @@
 
 | 课次 | 课中问题与知识点 | 课后作业 |
 | --- | --- | --- |
+| 第 56 课 | [进城与回乡、定语从句和动词变位](lesson-56/class-questions.md) | [下次再考 cerrar，记下两句定语从句](lesson-56/homework.md) |
 | 第 55 课 | [四种 se、代词与旅行课文](lesson-55/class-questions.md) | [四种 se 辨析 10/10 与旅行词表复习](lesson-55/homework.md) |
 | 第 54 课 | [旅行偏好、两种 lo 与优劣比较](lesson-54/class-questions.md) | [口语要求与上次任务回查](lesson-54/homework.md) |
 | 第 53 课 | [交通理由、命令式与早到](lesson-53/class-questions.md) | [补发上节文章；下节检查星期与hablar](lesson-53/homework.md) |
