@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第56课进城与回乡、定语从句和动词变位](lessons/lesson-56/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-56/homework.md)。12月22日：读到 vive de la tierra，辨认 que 指代的人群。下次再考 cerrar，未确认新增书面或朗读作业。[本课词汇](vocabulary.md#第-56-课)。
+- 最新课程：[第57课大学生的一天、quedar 与三种 nos](lessons/lesson-57/class-questions.md)｜[朗读稿与作业](lessons/lesson-57/homework.md)。12月24日精读完第一段，听力到第3句 antes del desayuno。老师要求12月25日发朗读录音，未明确终止句。另有十句书面练习待发题。[本课词汇](vocabulary.md#第-57-课)。
+
+- 前课内容：[第56课进城与回乡、定语从句和动词变位](lessons/lesson-56/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-56/homework.md)。12月22日：读到 vive de la tierra，辨认 que 指代的人群。下次再考 cerrar，未确认新增书面或朗读作业。[本课词汇](vocabulary.md#第-56-课)。
 
 - 前课内容：[第55课四种 se、代词与旅行课文](lessons/lesson-55/class-questions.md)｜[作业批改 10/10 与复习要求](lessons/lesson-55/homework.md)。12月17日：读到海滩段口号，区分关门动作与门的状态。12月22日四种 se 辨析全对，另背上节旅行词表未熟部分。[本课词汇](vocabulary.md#第-55-课)。
 

@@ -4,13 +4,86 @@
 
 > 历史作答：**第47课代词位置书面作业19/22**（11月27日补录已批改答案）。代词位置和动词原形选择正确，三处拼写或用词进入[第47课拼写复习](#lesson47-homework-spelling)。第37课过去分词作业补答后12/15，第7—9题仍在[课后纠错队列](#lesson37-homework-20261026)；不重复计错。
 
-> 最新更新：**2026-12-22第56课**。进城与回乡、关系从句和关窗变位。整理稿可读00:05—69:28，有网络中断，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
+> 最新更新：**2026-12-24第57课**。大学生日程、quedar 与 quedarse、三种 nos 和听写。精读到第一段末，听力到 antes del desayuno。整理稿可读 00:02–64:09，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
 
 > 收录课堂中已明确学到或已明确说明语义的单词、短句与表达，以及你明确要求记录的课后纠错；AI 补充表达单独注明来源。各课模块按课次倒序排列，最新一课插在最前；不将仅用于发音示范、但未讲词义的例词混入本表。
 >
 > 第 2—14 课保留原有三列格式。从第 15 课起改用七列：`单词／短句｜语义｜用法与说明｜状态｜首次学习｜遗忘轨迹／本节表现｜复习安排`。状态区分“新词·普通／重点／核心”“旧词·记得”“旧词·遗忘”。旧词遗忘必须写清累计第几次、此前遗忘课次和本节内部重复次数；首次学习与历史遗忘课次由 Codex 查询旧课记录后填写，不能由 Record 猜测。
 >
 > 复习安排：新普通词至少进入后续 1 次复习，新重点／核心词至少 2 次；旧词第 1／2／3／4 次及以上遗忘，分别安排后续 2／3／4／5 次复习。高频、核心或会阻碍后续学习的内容增加 1 次，最多 5 次；累计第 4 次及以上遗忘时，连续两次回答正确后才能退出重点队列。同一词在同一节课反复忘记只增加一次累计遗忘课次，但要记录本节重复次数。`复习安排` 同时填写“重要性；计划 N 次；已正确 N 次；待 N 次”；仅生成题目不算完成，后续实际回答正确才结算，答错则新增遗忘课次并重新计算。
+
+## 第 57 课
+
+2026-12-24 · [大学生的一天与 33 道自测](lessons/lesson-57/class-questions.md)｜[朗读稿与老师要求](lessons/lesson-57/homework.md)｜[听写复盘](lessons/lesson-57/class-questions.md#听写复盘)
+
+复习数字依次为**计划／独立正确／待复习**。同一项以最新记录为准，课内重复困难只计一课。原形、变位、造句和听辨分开核对。累计四课及以上的项目，连续两次独立答对后再移出重点。
+
+### 先分清留下的人和剩下的东西
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| quedar → queda / quedan | 剩下 | Queda tiempo. / Quedan dos días. 剩下的东西作主语。 | 新义·核心 | 本义第57课 | 34:26–40:07 经提示能解释主语，复数未独立验证。 | 核心3／0／3。 |
+| A alguien le queda algo. | 某人还剩某物 | A Juan le quedan cinco minutos. le 指 Juan，主语是 cinco minutos。 | 新句型·核心 | 间宾第14课，本句第57课 | 能复述“东西剩给某人”。本句直接说 Nos queda tiempo. | 与单复数同练，核心3／0／3。 |
+| quedarse en casa | 留在家里 | Nos quedamos en casa. 我们待在家里。 | 旧词·新对照 | 第56课 | 34:26 能联系“留下”，手记 quetarse 改为 quedarse。未独立造整句。 | 原形及主语沿核心3／0／3。 |
+| alguien / algo | 某人 / 某物 | Alguien llama. 有人打电话。Leemos algo. 我们读点东西。 | 旧词·人和物 | algo 第14课，alguien 见第43课 llamar a alguien | algo 第15、16课各有困难。35:48 解释两词，未确认独立互换。 | algo 沿核心4／0／4，alguien 重点2／0／2。 |
+| nos levantamos / bañarnos / nos queda | 我们起床 / 我们洗澡 / 我们还剩 | 动词前、原形后、间接宾语三种情况，按主语判断。 | 旧形式·新听辨 | nos 第14课，自复表第43课，起居第48课，本对照第57课 | 56:57 起床句漏听 nos，59:29 独立听出 Después de bañarnos，59:39 条件句需重放。每段只算一轮。 | 两处弱读核心3／0／3，洗澡短句已听对1次，不抵整组。 |
+| bañar a alguien / bañarse | 给某人洗澡 / 自己洗澡 | Baño a mi hijo. / Me baño. | 新用法与旧词 | bañarse 第48课，及物用法第57课 | 26:07 说不知道，误把 bañar 当名词。洗澡义首次跨课提取困难1轮。 | 对照核心3／0／3。 |
+| Voy a bañar a mi hijo. | 我打算给儿子洗澡 | voy a + 原形，第二个 a 引出人的直接宾语。 | 旧规则·新造句 | 计划义第27课，人的直接宾语见第38课 | 第47课计划义需提示。27:08–28:59 需补 a 并解释“打算”，本句纠正1轮。 | 整句核心3／0／3。 |
+| si / sí | 如果 / 是的 | Si tengo tiempo, leo. / Sí, tengo tiempo. | 熟词·条件义 | sí 第7课，si 表“是否”第34课，条件义第57课 | 31:34 主动问 if 和 yes 的区别。 | 条件句核心3／0／3。 |
+| la vía / todavía | 道路、路线 / 还、仍然 | una vía importante 一条重要道路。Todavía tengo tiempo. 我还有时间。 | 新记录 | 均首次见于第57课 | 29:47 补充 vía。30:33 对 todavía 没印象，未查到更早教学记录。 | vía 普通1／0／1，todavía 重点2／0／2。 |
+
+### 从早起到下午运动
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| un horario muy apretado | 很紧的日程 | un horario 阳性单数，apretado 随名词配合。 | 旧词·阅读与听辨 | horario 第36课，搭配第53课 | apretado 第54课忘，55课部分恢复，57课25:59 独立答对“紧凑的”。horario 第38课词义困难，本次53:00 听辨需重放1组。 | 形容词释义重点2／1／1，标题听辨重点2／0／2。 |
+| universitario/a | 大学的，大学生 | Los estudiantes universitarios tenemos… 我们大学生有…… | 新词·重点 | 第57课 | 32:10 能译出首句大意。54:19–56:07 长词反复听后复述。 | 连读与听辨重点2／0／2。 |
+| temprano / pronto | 早 / 很快、不久，也可指早 | Me levanto temprano. 我早起。Llego pronto. 我很快就到。 | 旧词·语境 | temprano 第48课，pronto 第6课，作息义第50课 | 48课把 temprano 译成“快”，53课仍需辨义。33:15 经解释区分，手记 temparno 再改为 temprano。 | 语境沿核心3／0／3，拼写同练。 |
+| antes de / después de | 在……之前 / 之后 | antes del desayuno / después de bañarnos，接名词或原形。 | 旧搭配·听辨 | 第47课题面与讲解 | 第47课 después de 曾猜错。40:18 问用法，62:20 明说忘了“之前”，听辨首次明确困难1轮。 | 听辨核心3／0／3，搭配沿重点2／0／2。 |
+| el desayuno / desayunar | 早餐 / 吃早餐 | antes del desayuno 是课本原文。antes de desayunar 意思接近。 | 旧词·名词提取 | 第29课已有，首学待确认 | 29课早餐组提取困难，49课是词形。40:48 名词忘记1轮，组内第2个提取困难课次。句末听辨另记。 | 名词与动词重点3／0／3。 |
+| cenar / la cena | 吃晚餐 / 晚餐 | Ceno a las nueve. 我九点吃晚餐。 | 旧词·动词第4次 | cena 第14课，cenar 第21课已有，更早待确认 | 21、29、50课提取失败，52课能拼读释义。57课41:05 明说不会1轮，老师要求先记动词。 | 提取重点5／0／5，需连续两次正确。51课听辨沿3／0／3。 |
+| almorzar / el almuerzo | 吃午餐 / 午餐 | almuerzo、almorzamos。después del almuerzo 午饭后。 | 旧词·餐次与时间 | 第39课 | 48:10–49:22 把午饭后理解为早饭前，纠正1轮。老师最终明确要记动词和 o → ue。 | 搭配与变位核心3／0／3。 |
+| al comenzar las clases | 课程开始时 | al + 原形。comenzar 与 empezar 都表示开始。 | 新词与搭配 | empezar 见第47课题面，comenzar 第57课 | 42:07 把 al 看成 A1。42:52 老师要求先整块记。 | 重点2／0／2。 |
+| ya / apenas / nunca | 已经 / 几乎不 / 从不 | Ya apenas tenemos tiempo. 我们已经几乎没时间了。 | 新副词与旧词 | ya 第2课，nunca 第50课，apenas 第57课 | ya 第52、57课两次辨义困难，本课44:20 忘记1轮。44:55 独立答出 nunca，未考否定词序。 | ya 核心4／0／4，apenas 重点2／0／2，nunca 释义重点2／1／1。 |
+| respirar / reparar | 呼吸 / 修理 | tiempo para respirar 喘口气的时间。Reparo el coche. 我修车。 | 新词·近形对照 | 第57课 | 45:33 先把呼吸猜成休息。47:30 要记 reparar，跟读后未独立复测。 | 对照重点2／0／2。 |
+| descansar / hacer una pausa | 休息 / 暂停一下 | descansar una hora 休息一小时。 | 旧词与新搭配 | descansar 第39课首次可靠释义，短语第57课 | 39课曾说熟悉但不懂。45:57 明确忘记1次，49:28 再卡住1次，合计2个困难课次。 | 提取重点3／0／3，暂停搭配普通1／0／1。 |
+| tener que + 原形 | 必须做某事 | Tenemos que descansar. 我们必须休息。 | 旧结构·第1次跨课遗忘 | 第35课 | 35课当堂未懂。49:42 明说不眼熟1轮，借 have to 提示后恢复。 | 核心3／0／3。 |
+| por eso / por la tarde | 因此 / 下午 | Por eso descansamos. 因此我们休息。Por la tarde estudio. 下午我学习。 | 旧短语·时段纠正 | 因果第49课，下午第36课 | 51、52课因果义需提示。50:29 把下午译成晚上，时段首次明确误译1轮。 | 时段重点2／0／2，因果沿重点2／0／2。 |
+| muchos de nosotros | 我们中的许多人 | Muchos de nosotros hacemos deporte. 对照 nuestro libro 我们的书。 | 新搭配·代词辨析 | nosotros 第5课，物主第8课，本搭配第57课 | 50:40 能说大意，追问 nuestro。未验证物主四种形式。 | 本句重点2／0／2，代词分类沿核心4／0／4。 |
+| hacer algo de deporte | 做些运动 | algo de + 名词表示一定的量。 | 熟词新搭配 | hacer deporte 第39课，algo de ropa 见第46课，本句第57课 | 51:22 追问为什么加 de，提示后理解。 | 数量结构重点2／0／2。 |
+| sobre / sobre todo | 关于 / 尤其 | Leo sobre España. / Me gusta sobre todo leer. | 旧词·辨义 | sobre 第15课，sobre todo 第37课可查 | 38课短语释义正确，应用需提示。52:22 能说短语，“关于”仍需提示。 | 关于义沿重点2／0／2，短语释义2／1／1，造句2／0／2。 |
+
+### 课前抽查与纠错
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| la Nochebuena / la Navidad | 平安夜 / 圣诞节 | Hoy es Nochebuena. 今天是平安夜。¡Feliz Navidad! 圣诞快乐！ | 新节日与旧祝福 | Navidad 第47课，Nochebuena 第57课 | 00:36 强调连写。01:14 圣诞祝福有复述，拼读未核实。 | 平安夜普通1／0／1，祝福沿重点2／0／2。 |
+| el cumpleaños | 生日 | ¡Feliz cumpleaños! 生日快乐！复数 los cumpleaños。 | 旧词·第2次跨课遗忘 | 第46课 | 46课当堂忘，52、57课跨课忘。01:39 需提示1轮。 | 高频核心4／0／4。 |
+| acostarse / dormir | 上床 / 睡觉 | Me acuesto a las once. Duermo ocho horas. | 旧词·睡觉义第2次 | acostarse 第51课，dormir 第27课 | 第55课忘 dormir，57课03:47 又混淆1轮，提示 dorm- 后恢复。未测 me acuesto。 | 辨义重点3／0／3，上床变位沿核心3／0／3，拼写另测。 |
+| cerrar / abrir | 关 / 开 | cierro、cerrado 对照 abro、abierto。 | 旧词·开关辨义 | 第21课，状态第36课，分词表第43课 | cerrar 见36、43、52、56课，abrir 见41、43、50、56课。05:26–06:45 再混淆1组，各第5个相关课次。完整口答不清。 | 核心5／0／5，须连续两次独立正确。abierto 口答沿3／1／2。 |
+| no … sino … / pero | 否定后改正 / 但是 | No es español, sino portugués. Me gustan los perros, pero no los gatos. | 新连词·重点 | sino 第57课，gustar 第20课 | 07:08–10:50 从狗的造句引入。语言对照的原答结尾缺失，不结算否定句。 | 对照重点2／0／2，旧 me 语序沿核心4／0／4。 |
+| aburrido/a | 无聊的、乏味的 | una película aburrida 一部无聊的电影。 | 旧词·释义范围 | 第51课 | 55、56课提取困难。57课11:31 只答“无聊的人”，范围偏窄1次，合计3个相关课次。 | 重点4／0／4。 |
+| ser → soy, eres, es, somos, sois, son | 是 | Mis nietos son muy guapos. 我的孙子们很帅。Quiero ser profesor. 我想当老师。 | 旧词·原形与人称 | ser 第5课，nietos 见第8课 | 原形第50课忘、51课答对。57课12:27 和15:58 两次卡住，原形累计2课。人称见11、16、57课，soy 独立正确，eres、son、sois 仍需提示。 | 原形核心4／0／4，人称核心5／0／5，单项 soy 正确1次。 |
+| el siglo / la época | 世纪 / 时代、时期 | el siglo XX 二十世纪。La época ha cambiado. 时代变了。 | 旧词·手记辨义 | siglo XX 第40课，época 第23课 | 16:52、20:12 两次需提示。手记把 época 写成世纪，首个明确混淆课次，口头不另加。 | 对照重点2／0／2。 |
+| este fenómeno / esto | 这个现象 / 这件事 | Este fenómeno es frecuente. 中性 esto 可以独立使用。 | 旧词·指示词配合 | este 第11课，中性概念第12课，fenómeno 第56课 | 35课指示词整组遗忘，57课17:39 误用 esto 修饰名词1轮。具体这一格首次明确。 | 整组核心4／0／4，现象一词随句复查。 |
+| frecuente | 常见的 | un fenómeno frecuente / dos fenómenos frecuentes。 | 旧词·词尾 | 第56课 | 18:02–18:52 受英语 frequent 干扰，词尾 e 首次明确纠正1轮。 | 拼读重点2／0／2。 |
+| fumar / -ar, -er, -ir | 抽烟 / 三类动词原形词尾 | fumar、comer、definir。 | 旧词·词尾分类 | 三类词尾第5课，fumar 第56课 | 18:54–19:24 抽烟需提示，三类词尾混淆1轮，未测原形作主语。 | fumar 沿重点2／0／2，词尾核心3／0／3。 |
+| cambiar → cambian / ha cambiado | 他们改变 / 已经改变了 | Los tiempos cambian. La época ha cambiado mucho. | 旧词·新分词 | 动词第38课，cambian 第56课，分词规则第37课，完成时第43课 | 19:32 把他们说成我们，追问后自纠。20:12 分词误作 cambito。本课人称、分词各1轮，yo 的 cambio 独立正确。 | 人称核心3／0／3，分词核心3／0／3，同轮练。haber 整表沿5／0／5。 |
+| ¡Buenos días! / ¡Buenas tardes! / ¡Buenas noches! | 早上好 / 下午好 / 晚上好 | el día 阳性，la tarde 和 la noche 阴性。 | 旧词·问候第2个困难课次 | 第3课 | 第16课忘早安。24:23–25:20 先说 Buena mañana，后说 Buenas días，一轮内两处纠正。 | 核心4／0／4。 |
+| la tierra | 土地、国土 | tierra 可指家乡、国土。vivir de la tierra 靠种地为生。 | 旧词·义项 | 第20课，耕地第49课 | 23:21 答“土地、国家”，老师细化为国土。上节与 campo 的比较和生计搭配未测。 | 辨义沿重点2／0／2，生计搭配沿核心3／0／3。 |
+
+### 已独立答对的旧项
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| tiempo suficiente | 足够的时间 | Tengo tiempo suficiente para organizar una fiesta para Navidad. | 旧词·造句通过 | 第56课 | 02:14–03:02 整句获肯定，词义和搭配通过。 | 普通1／1／0。 |
+| ponerse / llevar | 穿上 / 穿着 | Me pongo la camisa. / Llevo una camisa. | 旧词·原形通过 | llevar 第10–11课，穿上见第12课，对照第54课 | 03:27 独立说出两个原形，区别解释不清。未确认 Me lo llevo. | 原形正确1次，动作与状态造句沿核心3／0／3。 |
+| el gato | 猫 | gato / gata，公猫 / 母猫。 | 旧词·拼写 | 第9课 | 55课词形不稳，57课10:54 独立拼出 G-A-T-O，未测 perro。 | 猫的词形重点2／1／1。 |
+| lejos de | 离……远 | lejos de la escuela 离学校远。 | 旧词·词形 | 第23课已查，更早待确认 | 23、24课词义，34、56课词形。11:10 独立说出 lejos，末尾 s 正确，未确认 de。 | 词形核心5／1／4，连续正确1次，整句另测。 |
+| definir | 定义 | definir → define。 | 旧词·原形 | 第55课 | 23:37 独立答对原形，未测 Un país se define por… 的分析。 | 原形正确1次，句型沿重点2／0／2。 |
+| ayer / hoy / mañana | 昨天 / 今天 / 明天 | mañana 也可以指早上。 | 旧词·日期提取 | ayer 第27课已有，hoy 第16课，mañana 第6课、上午义第27课 | ayer 第27、55课忘，今天与明天见37、49课。24:04 三词和“早上”都独立答对。 | 昨天与今明对照各核心4／1／3，同轮复查。 |
+
+*soy、cambio、apretado、nunca* 和 *Después de bañarnos* 的局部正确已记在对应行。上节的 *aventurero* 本次原答不清，保留[第 56 课计划](#第-56-课)。[第 55 课作业](lessons/lesson-55/homework.md)成绩不重复计入。
 
 ## 第 56 课
 
