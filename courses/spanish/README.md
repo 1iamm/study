@@ -2,7 +2,9 @@
 
 ## 最新内容
 
-- 最新课程：[第57课大学生的一天、quedar 与三种 nos](lessons/lesson-57/class-questions.md)｜[朗读稿与作业](lessons/lesson-57/homework.md)。12月24日精读完第一段，听力到第3句 antes del desayuno。老师要求12月25日发朗读录音，未明确终止句。另有十句书面练习待发题。[本课词汇](vocabulary.md#第-57-课)。
+- 最新课程：[第58课乡村生活与否定结构](lessons/lesson-58/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-58/homework.md)。12月28日从 Estos hombres y mujeres 续读，最后可辨片段为 El campo también es rutina. 下次考 vivir 的“经历”义。转写末句截断，新增提交任务待确认。[本课词汇](vocabulary.md#第-58-课)。
+
+- 前课内容：[第57课大学生的一天、quedar 与三种 nos](lessons/lesson-57/class-questions.md)｜[朗读稿与作业](lessons/lesson-57/homework.md)。12月24日精读完第一段，听力到第3句 antes del desayuno。老师要求12月25日发朗读录音，未明确终止句。另有十句书面练习待发题。[本课词汇](vocabulary.md#第-57-课)。
 
 - 前课内容：[第56课进城与回乡、定语从句和动词变位](lessons/lesson-56/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-56/homework.md)。12月22日：读到 vive de la tierra，辨认 que 指代的人群。下次再考 cerrar，未确认新增书面或朗读作业。[本课词汇](vocabulary.md#第-56-课)。
 

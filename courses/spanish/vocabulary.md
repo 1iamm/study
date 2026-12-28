@@ -4,13 +4,98 @@
 
 > 历史作答：**第47课代词位置书面作业19/22**（11月27日补录已批改答案）。代词位置和动词原形选择正确，三处拼写或用词进入[第47课拼写复习](#lesson47-homework-spelling)。第37课过去分词作业补答后12/15，第7—9题仍在[课后纠错队列](#lesson37-homework-20261026)；不重复计错。
 
-> 最新更新：**2026-12-24第57课**。大学生日程、quedar 与 quedarse、三种 nos 和听写。精读到第一段末，听力到 antes del desayuno。整理稿可读 00:02–64:09，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
+> 最新更新：**2026-12-28第58课**。续读乡村生活，复习 algo、nada 和否定结构。下次抽查 vivir 的“经历”义。可读记录在 1:02:47 截断，未核听原音。[第47课作业拼写](#lesson47-homework-spelling)、[10月14日gustar错题](#lesson31-homework-20261014)、[10月11日翻译错题](#lesson30-homework-20261011)、[10月7日作文队列](#writing-review-20261007)及第43—44课分词／haber检查仍按各自证据复习。
 
 > 收录课堂中已明确学到或已明确说明语义的单词、短句与表达，以及你明确要求记录的课后纠错；AI 补充表达单独注明来源。各课模块按课次倒序排列，最新一课插在最前；不将仅用于发音示范、但未讲词义的例词混入本表。
 >
 > 第 2—14 课保留原有三列格式。从第 15 课起改用七列：`单词／短句｜语义｜用法与说明｜状态｜首次学习｜遗忘轨迹／本节表现｜复习安排`。状态区分“新词·普通／重点／核心”“旧词·记得”“旧词·遗忘”。旧词遗忘必须写清累计第几次、此前遗忘课次和本节内部重复次数；首次学习与历史遗忘课次由 Codex 查询旧课记录后填写，不能由 Record 猜测。
 >
 > 复习安排：新普通词至少进入后续 1 次复习，新重点／核心词至少 2 次；旧词第 1／2／3／4 次及以上遗忘，分别安排后续 2／3／4／5 次复习。高频、核心或会阻碍后续学习的内容增加 1 次，最多 5 次；累计第 4 次及以上遗忘时，连续两次回答正确后才能退出重点队列。同一词在同一节课反复忘记只增加一次累计遗忘课次，但要记录本节重复次数。`复习安排` 同时填写“重要性；计划 N 次；已正确 N 次；待 N 次”；仅生成题目不算完成，后续实际回答正确才结算，答错则新增遗忘课次并重新计算。
+
+## 第 58 课
+
+2026-12-28 · [乡村生活、否定结构与 18 道自测](lessons/lesson-58/class-questions.md)｜[下次抽查与记忆要求](lessons/lesson-58/homework.md)｜[42 条手记核对](lessons/lesson-58/class-questions.md#手记逐项核对)
+
+**下次要考 vivir 表示“经历”。** 数字依次为计划／独立正确／待复习，同一能力以最新记录为准。重复尝试合为一轮，累计四个及以上困难课次的项目须连续两次独立答对。跟读、提示后复述和未核实的转写不抵扣次数。
+
+### 下次抽查与课堂重点
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| vivir + 直接宾语 | 经历某事 | Hemos vivido una época difícil. 我们经历过一段艰难的时期。 | 旧义·下次再考 | 生活第7课，经历义第56课 | 56:26–57:49 想不起另一义，造句未完成。此义首次跨课遗忘1轮，57:46 要求再考。 | 经历义核心3／0／3，vivir de 沿3／0／3。 |
+| comenzar / empezar | 开始 | La clase comienza. / La clase empieza. 都有 e → ie。al comenzar la clase 表示上课时。 | 旧词·变位 | empezar 见第47课题面，comenzar 和 al comenzar 第57课 | 04:56–08:20 能说出原形，造句只辨清开头。老师要求记变位，未确认完整口答。 | 变位核心3／0／3，时间结构沿重点2／0／2。 |
+| volver al campo / vivir de la tierra | 回乡 / 靠种地为生 | El campo no es romántico. 乡村生活并不浪漫。 | 旧词·辨义第2课次 | 土地第20课，耕地第49课，乡村第50课 | 56、58课混淆。41:56–42:36 把乡村译为土地1轮，提示后改正。 | 辨义重点3／0／3，生计搭配同轮。 |
+| el paro / una solución al paro | 失业 / 一种解决失业的办法 | estar en paro 处于失业状态。用 solución a 引出问题，a + el → al。 | 新词与搭配 | 第58课 | 48:05–49:27 问能否用 de。老师强调记 a。la solución del problema 可指该问题的解答。 | 失业重点2／0／2，搭配重点2／0／2。 |
+| el jefe / la jefa | 上司、负责人、老板 | Mi jefa es amable. 我的上司很友善。 | 旧词·老师要求会说 | 第8课 | 第8课物主搭配曾答对。55:10–55:25 明确要会说，未独立复测，无新增遗忘。 | 重点2／0／2。 |
+
+### 课前抽查和造句
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| la carrera universitaria | 大学专业、学位课程 | ¿Qué carrera estudias? 你读什么专业？ | 新搭配 | 第58课 | 02:18–03:35 对照英语 major 和 career，读音未核实。 | 重点2／0／2。 |
+| antes del desayuno | 早餐前 | de-sa-**yu**-no，重读 yu。对照 antes de desayunar。 | 旧词·纠音 | 早餐第29课已有，搭配第57课 | 03:55–04:21 本次纠音1轮。老师说昨天也曾读错，不推定具体课次。第57课为名词提取与听辨。 | 重音重点2／0／2，旧词义沿3／0／3。 |
+| el almuerzo / almorzar | 午餐 / 吃午餐 | el almuerzo 有 l。Yo almuerzo a la una. 我一点吃午餐。 | 旧词·提取 | 第39课 | 57课餐次与前后混淆。04:24–04:49 忘记午餐词1轮，手记 amuerzo 单列为拼写问题。 | 名词重点2／0／2，搭配及变位沿核心3／0／3。 |
+| reparar / respirar | 修理 / 呼吸 | Reparo el coche. 我修车。tiempo para respirar 喘息的时间。 | 旧词·修理义首次遗忘 | 第57课 | 09:13–09:37 呼吸的原形接近正确，明确说修理有点忘了1轮。 | 修理重点2／0／2，呼吸随句复查。 |
+| el gorro | 帽子、毛线帽 | Llevo un gorro. 我戴着帽子。 | 新词·普通 | 第58课 | 09:41–09:57 临时补充，未单独复测。 | 普通1／0／1。 |
+| la calefacción | 暖气、供暖系统 | No hay calefacción. 没有暖气。 | 旧词·首次明确提取困难 | 第29课 | 30课靠提示。10:17–10:34 明确没印象1轮，提示后想起。 | 重点2／0／2。 |
+| ir al trabajo | 去上班 | Tengo que ir al trabajo. 我得去上班。trabajador 指劳动者。 | 旧搭配·第2个相关课次 | trabajo 第6课，上班句见第53课 | 53课出现 a trabajo。11:22–12:14 用词不稳1轮，老师给出搭配后复述。 | 搭配核心4／0／4，tener que 沿3／0／3。 |
+| el deporte / hacer deporte | 运动 / 做运动 | Hago deporte. 我运动。Hago algo de deporte. 我做点运动。 | 旧词·名词提取 | 第20课作业，搭配第39课，数量第57课 | 39课曾不熟，12:43–13:15 名词靠提示1轮。短语近似正确，未独立说全。 | 提取与搭配重点2／0／2。 |
+| fumar | 抽烟 | Nunca fumo. 我从不抽烟。 | 旧词·首次明确遗忘 | 第56课 | 57课提示后恢复。15:38–16:09 明确没印象1轮。 | 重点2／0／2。 |
+| con frecuencia / frecuentemente / siempre | 经常 / 频繁地 / 总是 | Hago deporte con frecuencia. 我经常运动。 | 旧词·第2次辨义困难 | siempre 第46课，frecuentemente 第51课，con frecuencia 见第56课 | 55课把总是说成经常。16:15–17:48 反向混淆1轮，另一个想说的词不明确。 | 对照重点3／0／3，形容词 frecuente 词尾另测。 |
+| ¿Qué tiempo hace hoy? / ¿Qué hora es? | 今天天气怎样？ / 现在几点？ | Hace frío. 天冷。Es la una. 一点。¿Cuánto tiempo necesitas? 问时长。 | 熟词·天气问句 | tiempo 见第9课，钟点第36课，时长第42课，天气问法第58课首次可查 | 37课是两种钟点问法混淆。17:58–19:25 把天气问句理解成问几点1轮，时间和时代义保留。 | 天气和钟点核心3／0／3，时长沿重点2／0／2。 |
+| conocer → conozco / conocido | 认识、熟悉 | Ya conozco a Ana. 我已经认识安娜。He conocido a Ana. 我认识了安娜。 | 旧动词·时态和人称 | 第14课，conozco 第43课，分词应用第58课 | 21:32–23:57 造句需提示1轮，23:12–23:17 独立答出分词，未完成整句。 | 现在时和完成时核心3／0／3，分词单项已对1次。 |
+| poco / un poco / un poco de | 少 / 一点 / 一点…… | He aprendido poco. 学得少。He aprendido un poco de español. 学了一点西语。 | 旧词·数量对照 | un poco 第5课，数量搭配见第22课，本对照第58课 | 21:18–24:11 随完成时练数量，mucho 的词义独立答对，未验证三个短语互换。 | 对照重点2／0／2。 |
+
+### 返乡者的生活
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| estos hombres y mujeres | 这些男女 | 指上文返乡的人。hombre 和 mujer 的配偶义要看语境。 | 旧词·基本义 | 第11课 | hombre 第17、53课，mujer 第17课有困难。第54课两词正确。24:55–25:15 误作夫妻1组，分别累计3、2课。 | hombre 核心5／0／5，mujer 核心4／0／4，同句测。 |
+| el/la ecologista | 环保人士 | Ella es ecologista. 她是环保主义者。ecológico/a 形容环保，ecólogo/a 是生态学家。 | 新词·辨义 | ecológico 第52课，ecologista 第58课 | 25:18–27:26 先译成生态学家，纠义和纠读合为1轮新词学习。 | 重点2／0／2，ecológico 沿2／1／1。 |
+| en la teoría / en la práctica | 在理论上 / 在实践中 | la teoría 重读 rí。En teoría es fácil. 理论上很容易。 | 新词与对照 | 第58课 | 27:33–29:24 理论一词靠提示，能译出实践。 | 对照重点2／0／2。 |
+| la pera | 梨 | Como una pera. 我吃一个梨。 | 旧词·第2次提取困难 | 第41课已教，更早待确认 | 41课明确遗忘。30:28–31:05 再问梨怎么说1轮，最后原答不清。 | 重点3／0／3。 |
+| no … sino … / pero | 纠正前项 / 普通转折 | No me gusta comer manzanas, sino peras. 我喜欢吃梨，不喜欢吃苹果。 | 旧结构·首次明确忘记否定条件 | 第57课 | 28:39–28:45 独立说对“而是”。31:02–32:05 忘了先否定1轮，没核实整句。 | 完整造句核心3／0／3，词义正确1次。 |
+| su vida / sus casas | 他们的生活 / 他们的房子 | su 配单数 vida，sus 配复数 casas。 | 旧结构·提问 | 第8课 | 23、25课有提取错误。32:25–39:26 追问是否加 s，未确认独立改错。 | 物主配合沿核心4／0／4。 |
+| barato/a / aburrido/a | 便宜、开销低 / 无聊 | Su vida es barata. 他们生活开销低。pobre 表贫困，也可表示可怜。 | 旧词·价格义第3次 | barato 第18课，pobre 第30课，aburrido 第51课 | 53、54课未能直接提取 barato。32:25–33:52 错译无聊1轮。abrrido 只记手记漏 u。 | 价格义重点4／0／4，aburrido 沿4／0／4，pobre 位置义保留1／1／0。 |
+| algo excéntrico/a | 有点古怪 | algo 直接修饰形容词。对照 algo de agua 一些水。 | 新形容词与程度副词 | algo 第14课，数量结构见第46、57课，程度义第58课 | 35:33–36:52 新学程度义。代词义第15、16课的困难另记。 | 程度义重点2／0／2，代词沿4／0／4。 |
+| nada idílico/a | 一点也不如田园诗般美好 | La vida no es nada idílica. nada 修饰 idílica。 | 新形容词与程度否定 | No pasa nada 第2课，代词第31课，程度义第58课 | 36:54–39:15 结合上下文译出。与“什么也没有”分开练。 | 程度否定核心3／0／3。 |
+| No me gusta nada comer manzanas. | 我一点也不喜欢吃苹果。 | 换成水果作主语用 No me gustan nada las manzanas. | 旧句型·新程度用法 | gustar 第20课，否定第30课，本组合第58课 | 37:40–38:51 多次试说为1轮，语序和主语需要提示，未独立完成。 | 新句核心3／0／3，gustar 综合沿5／0／5，连续两次独立正确后退出重点。 |
+| todos los días | 每天 | Los animales comen todos los días. 动物每天吃东西。todo el día 表示一整天。 | 旧搭配·第5个相关课次 | 第26课题面，明确讲解第41课 | 第41、46、50、52课相关困难。40:00–40:32 误拆为“所有东西”1轮，经提示恢复。 | 核心5／0／5，连续两次独立正确后退出重点。 |
+| el cultivo / cultivar | 农作物、栽培 / 种植、培养 | Los cultivos necesitan agua. 农作物需要水。cultivar una afición 培养爱好。 | 新名词·旧动词 | 种植第49课，培养义第56课，名词第58课 | 40:38–41:44 由动词提示后理解名词，未证实旧动词再次遗忘。 | 名词重点2／0／2，搭配沿重点2／0／2。 |
+| necesitan agua | 需要水 | necesitan 随 los cultivos 用复数，agua 作直接宾语。 | 旧动词·第2个人称应用困难课次 | necesitar 第9课 | 22课词义困难，24课词义正确但变位有误。40:48–41:44 先拆成“必要的水”，又说 necesita，合为1轮。 | 人称应用核心4／0／4，词义沿3／1／2。 |
+| dejar / dejan estas personas | 离开、放弃 / 这些人离开 | ¿Por qué dejan estas personas el banco? 主语在动词后，el banco 作直接宾语。 | 旧词·首次跨课遗忘 | 第56课 | 42:45–43:05 明确说忘了1次。43:11–45:49 另有主宾误判1轮，不重复计词义。 | 词义重点2／0／2，找主语核心3／0／3。 |
+| la oficina de arquitectos | 建筑师事务所 | la oficina 办公室，el arquitecto / la arquitecta 建筑师。 | 旧词·新组合 | oficina 第6课，建筑师第40课 | 45:57–46:54 建筑师词义提取困难1轮，办公室原答不足，未分别计错。 | 搭配和职业重点2／0／2。 |
+
+### 失业、独立和生活方式
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| para algunos / para otros | 对一些人 / 对另一些人 | Algunos viven aquí. Otros viven allí. 这里两词都单独指人。 | 旧词·新介词短语 | algunos … otros 第9课 | 43课 otros 与 obras 混淆。51:05–51:28 把 otros 猜成“额外的”1次，累计2个相关课次。 | 对照重点3／0／3。 |
+| algún libro / alguna idea / alguien | 某本书 / 某个想法 / 某个人 | ¿Tienes algún libro? Sí, tengo alguno. 有人用 alguien，一些人用 algunas personas。 | 旧词·缩尾与指人 | 复数第9课，alguien 见第43课，缩尾第58课补充 | 49:34–50:43 需辨析，手记把 alguien 译作一些人，未确认有相同口误。 | 缩尾与指人重点2／0／2。 |
+| significar → significa | 意味着、意思是 | ¿Qué significa esta palabra? 这个词是什么意思？ | 新词·主语省略 | 第58课 | 51:38–53:08 需承接前文的返乡选择，用单数 significa。 | 重点2／0／2。 |
+| la independencia económica y personal | 经济和个人独立 | económica 配阴性 independencia，personal 阴阳同形。 | 新名词与旧形容词 | independencia 第58课，经济方面的用法第23课，personal 第45课 | 53:22–53:46 提示后译出，不抵扣 económico 表经济实惠的选词练习。 | 新搭配重点2／0／2。 |
+| personal / el personal | 个人的 / 全体员工 | una decisión personal 个人决定。El personal trabaja aquí. 员工们在这儿工作。 | 旧词·词性对照 | 第45课 | 53:46–55:04 复讲集合名词，独立答出 persona 的“人”义，两项用法未单独验证。 | 沿重点2／0／2。 |
+| una forma de entender la vida | 理解生活的一种方式 | Entiendo la pregunta. 我理解问题。entender 发生 e → ie。 | 新搭配·新动词 | en forma de 见第40课，本搭配与 entender 第58课 | 55:32–56:26 把方式理解为性质，提示后拆解。 | 短语及变位核心3／0／3。 |
+| la rutina | 日常惯例、固定作息 | mi rutina diaria 我的日常作息。规则用 la regla。 | 新词·手记纠正 | 第58课 | 57:53–59:28 联系 routine 理解，手记写成“规则”，未证实口头也说错。 | 重点2／0／2。 |
+| claro / claro que sí | 清楚的 / 当然 | El texto es claro. 文章清楚明白。¡Claro! 当然！ | 旧词·再次提取困难 | 当然第18课，清楚第35课 | 35课清楚义不熟。59:31–59:55 明说学过但忘了1轮，提示后答出两义。首次能确认的跨课遗忘。 | 对照重点2／0／2。 |
+
+### 独立答对的旧项
+
+| 单词／短句 | 语义 | 用法与说明 | 状态 | 首次学习 | 遗忘轨迹／本节表现 | 复习安排 |
+| --- | --- | --- | --- | --- | --- | --- |
+| todavía | 仍然、还 | Todavía tengo tiempo. 我还有时间。 | 旧词·提取 | 第57课 | 01:28–01:36 能由中文说出西语词。 | 重点2／1／1。 |
+| bañar a alguien | 给某人洗澡 | Baño a mi hijo. 我给儿子洗澡。 | 旧词·词义通过 | bañarse 第48课，及物用法第57课 | 01:46–01:49 答对词义，造句前半由老师提供。 | 词义正确1次，两个 a 的造句沿核心3／0／3。 |
+| universitario/a | 大学的 | estudiante universitario 大学生。 | 旧词·提取 | 第57课 | 02:12–02:15 能说出形容词，未再听写长句。 | 词义正确1次，听辨沿重点2／0／2。 |
+| antes de / después de | 在……之前 / 之后 | antes del desayuno / después del almuerzo。 | 旧词·搭配 | 第47课 | 03:46–03:49 独立说出两组。第57课的听辨仍需实测。 | 搭配重点2／1／1，听辨核心3／0／3。 |
+| nunca | 从不 | Nunca fumo. / No fumo nunca. | 旧词·辨义 | 第50课 | 第57课和本课 09:05–09:09 均独立答出词义。 | 词义重点2／2／0，否定句沿2／0／2。 |
+| descansar | 休息 | Quiero descansar un rato. 我想休息一会儿。 | 旧词·原形 | 第39课 | 39、57课提取困难。10:50–11:00 独立说出原形，hacer una pausa 的完整读法未核实。 | 提取重点3／1／2。 |
+| Buenos días / Buenas tardes | 早上好 / 下午好 | día 阳性，tarde 阴性。 | 旧词·配合 | 第3课 | 16、57课早安有困难。12:25–12:36 两句问候配合正确。未测 Buenas noches。 | 早安核心4／1／3，其余同轮分测。 |
+| sobre / sobre todo | 关于 / 尤其 | sobre la mesa 在桌上，sobre las ocho 约八点。 | 旧词·部分通过 | 关于第15课，尤其第37课，约略第49课 | 13:28–13:51 独立说出短语和“关于”。38课已答对短语词义1次。 | 关于重点2／1／1，尤其词义2／2／0，造句沿2／0／2。 |
+| el cumpleaños | 生日 | ¡Feliz cumpleaños! 生日快乐！ | 旧词·提取 | 第46课 | 52、57课提取失败。15:28–15:36 独立答出，未验拼写。 | 核心4／1／3。 |
+| mucho | 很多 | mucho tiempo 很多时间。 | 旧词·提取 | 第8课 | 第20课数量词遗忘。23:52–23:59 答出 mucho，未考性数与副词用法。 | 数量词核心3／1／2，副词对照沿2／0／2。 |
+| el agricultor / la agricultora | 农民 | los agricultores 农民们。 | 旧词·词义 | 第49课 | 50课词形需提示，51课发音另记。47:13–47:20 独立答出农民义。 | 职业词义普通1／1／0，读音沿2／0／2。 |
+
+[课堂独立作答记录](lessons/lesson-58/class-questions.md#课堂抽查与纠错)另含 inglés、suficiente、tranquila、animal、persona 等局部正确。第 57 课已完成的 suficiente 造句不重复计分。
 
 ## 第 57 课
 
